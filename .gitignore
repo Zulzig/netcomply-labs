@@ -1,1 +1,9 @@
 labs/**/ma-quiche.txt
+node_modules/
+dist/
+*.tsbuildinfo
+labs/**/ma-quiche.txt
+.idea
+.DS_Store
+.ssh
+.ssh_config
