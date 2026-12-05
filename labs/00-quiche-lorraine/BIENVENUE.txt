@@ -1,0 +1,9 @@
+
+==============================================
+ NetComply Academy - TP 00 (test)
+==============================================
+ 1. Vérifier l'environnement : ./labs/00-quiche-lorraine/env-check.sh
+ 2. Écrire vos ingrédients   : labs/00-quiche-lorraine/ma-quiche.txt
+ 3. Lancer la vérification   : ./labs/00-quiche-lorraine/check.sh
+==============================================
+
